@@ -39,6 +39,34 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ![](http://cdn.wikimg.net/strategywiki/images/b/b1/Gun.Smoke_ARC_enemy_knifer.png)
 
+* Native Gunmen:
+
+![](http://cdn.wikimg.net/strategywiki/images/d/d1/Gun.Smoke_ARC_enemy_native_gunman.png)
+
+* Native Archers:
+
+![](http://cdn.wikimg.net/strategywiki/images/f/f3/Gun.Smoke_ARC_enemy_native_bowman.png)
+
+* Native Hatchet Thrower:
+
+![](http://cdn.wikimg.net/strategywiki/images/d/de/Gun.Smoke_ARC_enemy_native_hatchet.png)
+
+* Native Elder:
+
+![](http://cdn.wikimg.net/strategywiki/images/d/db/Gun.Smoke_ARC_enemy_native_elder.png)
+
+* Bull:
+
+![](http://cdn.wikimg.net/strategywiki/images/3/3a/Gun.Smoke_ARC_enemy_bull.png)
+
+
+
+
+
+
+
+
+
 
 
 
