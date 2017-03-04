@@ -15,29 +15,30 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 ***
 
-Enemies
+**Enemies**
 
 
 
-Gunman : 
+* Gunman : 
 
-![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png)
+![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png) http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png
 
-Sniper:  
+* Sniper:  
 
-![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png)
+![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png) 
 
-Bomber: 
+* Bomber: 
 
 ![](http://cdn.wikimg.net/strategywiki/images/2/25/Gun.Smoke_ARC_enemy_bomber.png)
 
-Rifleman:
+* Rifleman:
 
 ![](http://cdn.wikimg.net/strategywiki/images/3/33/Gun.Smoke_ARC_enemy_rifleman.png)
 
-Back-Stabber:
+* Back-Stabber:
 
 ![](http://cdn.wikimg.net/strategywiki/images/b/b1/Gun.Smoke_ARC_enemy_knifer.png)
+
 
 
 
