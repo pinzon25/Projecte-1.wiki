@@ -1,18 +1,20 @@
 
 ***
 
-Narrative Structure
+**Narrative Structure**
 
 
 The main plot is: “Controlling a cowboy in the Wild West you have to make your way through hostile cowboys of each level. Shooting barrels reveals power-ups such as boots, rifles and bullets. Each level has a weapon specialist end boss, like winchester, knives, darts and boomerangs”.
 So Gun.Smoke is a game that involve the player into the skin of a cowboy that has to find and catch 6 dangerous criminals that endanger the wild west.
 
-Level analysis
+**Level analysis**
 
 -All the enemies and items has been studied form level 1 to level 10.
+
 -All the names are originals of the Game.
 
 Enemies
+***
 
 
 Gunman : 
