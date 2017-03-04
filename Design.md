@@ -21,11 +21,11 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 * Gunman : 
 
-![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png) http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png
+![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png) ![](http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png)
 
 * Sniper:  
 
-![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png) 
+![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png) ![](http://cdn.wikimg.net/strategywiki/images/0/09/Gun.Smoke_ARC_enemy_native_sniper.png)
 
 * Bomber: 
 
