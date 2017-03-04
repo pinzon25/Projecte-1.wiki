@@ -13,8 +13,10 @@ So Gun.Smoke is a game that involve the player into the skin of a cowboy that ha
 
 -All the names are originals of the Game.
 
-Enemies
 ***
+
+Enemies
+
 
 
 Gunman : 
