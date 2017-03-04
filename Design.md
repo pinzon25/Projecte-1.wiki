@@ -17,23 +17,23 @@ Enemies
 
 Gunman : 
 
- http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png
+![]( http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png)
 
 Sniper:  
 
-http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png
+![](http://cdn.wikimg.net/strategywiki/images/0/0d/Gun.Smoke_ARC_enemy_sniper.png)
 
 Bomber: 
 
-http://cdn.wikimg.net/strategywiki/images/2/25/Gun.Smoke_ARC_enemy_bomber.png
+![](http://cdn.wikimg.net/strategywiki/images/2/25/Gun.Smoke_ARC_enemy_bomber.png)
 
 Rifleman:
 
-http://cdn.wikimg.net/strategywiki/images/3/33/Gun.Smoke_ARC_enemy_rifleman.png
+![](http://cdn.wikimg.net/strategywiki/images/3/33/Gun.Smoke_ARC_enemy_rifleman.png)
 
 Back-Stabber:
 
-http://cdn.wikimg.net/strategywiki/images/b/b1/Gun.Smoke_ARC_enemy_knifer.png
+![](http://cdn.wikimg.net/strategywiki/images/b/b1/Gun.Smoke_ARC_enemy_knifer.png)
 
 
 
